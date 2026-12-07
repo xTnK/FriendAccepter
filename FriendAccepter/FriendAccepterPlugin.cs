@@ -22,7 +22,7 @@ internal sealed class FriendAccepterPlugin : IBotFriendRequest, IGitHubPluginUpd
 	}
 
 	public string Name => nameof(FriendAccepter);
-	public string RepositoryName => "ezhevita/FriendAccepter";
+	public string RepositoryName => "xTnK/FriendAccepter";
 	public Version Version => Assembly.GetExecutingAssembly().GetName().Version ?? throw new InvalidOperationException(nameof(Version));
 
 	public Task<bool> OnBotFriendRequest(Bot bot, ulong steamID, CancellationToken cancellationToken = default) => Task.FromResult(true);
